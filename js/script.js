@@ -6,7 +6,10 @@ function fade(to){clearInterval(fd);fd=setInterval(function(){var v=au.volume+(t
 function pl(){au.play().catch(function(){});fade(.6);on=true;mb.classList.add('on')}
 function ps(){fade(0);on=false;mb.classList.remove('on')}
 mb.onclick=function(){on?ps():pl()};
-document.getElementById('op').onclick=function(){document.getElementById('cv').classList.add('open');document.body.classList.remove('lock');scrollTo(0,0);mb.classList.add('show');pl()};
+var cv=document.getElementById('cv');
+function openInv(){if(cv.classList.contains('opening'))return;cv.classList.add('opening');mb.classList.add('show');pl();hi.play().catch(function(){});
+setTimeout(function(){cv.classList.add('open');document.body.classList.remove('lock');scrollTo(0,0)},2400)}
+document.getElementById('op').onclick=openInv;document.getElementById('sl').onclick=openInv;
 var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.15});
 document.querySelectorAll('.rv,.rl,.rr,.rz').forEach(function(el){io.observe(el)});
 var T=new Date('2026-12-20T08:00:00+07:00');
