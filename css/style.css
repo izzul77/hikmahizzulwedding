@@ -1165,10 +1165,30 @@ body {
     color: #e8d3a0;
     border-radius: 18px;
     border: 1px solid rgba(217, 188, 132, .35);
-    background:
-        repeating-linear-gradient(45deg, rgba(255, 255, 255, .02) 0 2px, transparent 2px 4px),
-        radial-gradient(120% 90% at 85% 0%, #34343a 0%, #131316 45%, #050505 100%);
-    box-shadow: 0 18px 40px rgba(0, 0, 0, .55), inset 0 1px 0 rgba(255, 255, 255, .12);
+background:
+    repeating-linear-gradient(
+        45deg,
+        rgba(255, 255, 255, 0.18) 0 2px,
+        transparent 2px 4px
+    ),
+    radial-gradient(
+        120% 90% at 85% 0%,
+        rgba(255, 255, 255, 0.95) 0%,
+        #d9dce2 25%,
+        #aeb4be 55%,
+        #737d8b 100%
+    ),
+    linear-gradient(
+        135deg,
+        #f5f6f8 0%,
+        #c5cad2 45%,
+        #8e97a5 100%
+    );
+
+box-shadow:
+    0 18px 40px rgba(0, 0, 0, 0.30),
+    inset 0 1px 0 rgba(255, 255, 255, 0.75),
+    inset 0 -1px 0 rgba(70, 80, 95, 0.25);
     overflow: hidden;
 }
 
@@ -1232,7 +1252,7 @@ body {
     font-size: 2.8cqw;
     letter-spacing: .28em;
     text-transform: uppercase;
-    color: rgba(232, 211, 160, .8);
+    color: rgba(35, 40, 48, 1);
 }
 
 .a-mid {
@@ -1255,18 +1275,18 @@ body {
 .ctl {
     width: 7cqw;
     height: 7cqw;
-    color: rgba(232, 211, 160, .75);
+    color: rgba(35, 40, 48, 1);
 }
 
 .pinb {
     width: 10.5cqw;
     height: 10.5cqw;
     border-radius: 50%;
-    border: 1px solid rgba(217, 188, 132, .6);
+    border: 1px solid rgba(35, 40, 48, 1);
     display: flex;
     align-items: center;
     justify-content: center;
-    color: #e8d3a0;
+    color:rgba(35, 40, 48, 1);
 }
 
 .pinb svg {
@@ -1278,7 +1298,7 @@ body {
     font-family: 'Share Tech Mono', 'Courier New', monospace;
     font-size: 8cqw;
     letter-spacing: .1em;
-    color: #ecd9a8;
+    color: rgba(35, 40, 48, 1);
     text-shadow: 0 1px 0 #000, 0 -1px 0 rgba(255, 255, 255, .22);
 }
 
@@ -1287,7 +1307,7 @@ body {
     font-size: 3.9cqw;
     line-height: 1.55;
     letter-spacing: .04em;
-    color: #ecd9a8;
+    color: rgba(35, 40, 48, 1);
     text-shadow: 0 1px 0 #000;
 }
 
@@ -1297,7 +1317,7 @@ body {
     font-size: 2.3cqw;
     letter-spacing: .2em;
     text-transform: uppercase;
-    color: rgba(232, 211, 160, .6);
+    color: rgba(35, 40, 48, 1);
     margin-bottom: 2px;
 }
 
@@ -1306,7 +1326,7 @@ body {
     font-weight: 600;
     font-size: 4cqw;
     letter-spacing: .1em;
-    color: #ecd9a8;
+    color:rgba(35, 40, 48, 1);
 }
 
 .a-blk {
@@ -1314,7 +1334,12 @@ body {
     font-weight: 600;
     font-size: 5.4cqw;
     letter-spacing: .25em;
-    background: linear-gradient(135deg, #f6e3a6, #b8935a 55%, #f0d489);
+    background: linear-gradient(
+        135deg,
+        #34343a 0%,
+        #131316 55%,
+        #050505 100%
+    );
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
